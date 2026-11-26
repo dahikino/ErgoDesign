@@ -1,0 +1,19 @@
+# ErgoDesign Installer Wrapper for Windows PowerShell
+# Delegates to the zero-dependency cross-platform install.mjs (uses NTFS junctions; no Admin required).
+#
+# Examples:
+#   .\install.ps1 --all
+#   .\install.ps1 --claude --cursor
+#   .\install.ps1 --project C:\path\to\my-app --copy
+#   .\install.ps1 --uninstall --all
+
+$ErrorActionPreference = "Stop"
+$RepoDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+
+if (Get-Command node -ErrorAction SilentlyContinue) {
+  & node (Join-Path $RepoDir "install.mjs") @args
+  exit $LASTEXITCODE
+}
+
+Write-Error "Node.js 22+ is required for ErgoDesign. Install from https://nodejs.org/ and run: node `"$RepoDir\install.mjs`" --all"
+exit 1
