@@ -15,7 +15,11 @@
 [![UX Knowledge](https://img.shields.io/badge/UX%20Knowledge-36%20Topics-6d28d9.svg?style=flat-square)](#offline-knowledge-inventory)
 [![WCAG 2.2 AA](https://img.shields.io/badge/Accessibility-WCAG%202.2%20AA-15803d.svg?style=flat-square)](#pass-2--product-architecture--ergonomic-build)
 
-[3-Pass Architecture](#the-3-pass-workflow) · [Quick Install](#quick-install-linux-macos--windows) · [CLI Toolkit](#cli-toolkit-reference) · [Multi-Agent Matrix](#universal-ai-agent-support) · [Offline Catalog](#offline-knowledge-inventory) · [Attributions](./THIRD_PARTY_NOTICES.md)
+[3-Pass Architecture](#the-3-pass-workflow) · [Before vs. After](#before-vs-after-ergodesign) · [Quick Install](#quick-install-linux-macos--windows) · [CLI Toolkit](#cli-toolkit-reference) · [Multi-Agent Matrix](#universal-ai-agent-support) · [Offline Catalog](#offline-knowledge-inventory) · [Attributions](./THIRD_PARTY_NOTICES.md)
+
+<br />
+
+<img src="./assets/social-preview.png" alt="ErgoDesign — 3-Pass Ergonomic UI/UX & Visual QA Skill" width="100%" />
 
 </div>
 
@@ -38,6 +42,14 @@ No MCP server processes. No `npm install`. No context-window bloat.
 | **Offline Catalog** | Requires running MCP stdio processes | **1,945 curated CSV rows + 36 UX JSON bases** bundled locally (~1.7 MB) |
 | **Real Pixel QA** | Usually missing or requires heavy Playwright installs | Native Node 22+ **Chrome DevTools Protocol** screenshots + **Android ADB** `48dp` target audits |
 | **Agent Portability** | Limited to MCP-capable IDEs | Works across **Antigravity, Claude Code, Codex, Cursor, OpenCode, Windsurf**, plus **Grok / DeepSeek / ChatGPT** via [`PORTABLE_PROMPT.md`](./PORTABLE_PROMPT.md) |
+
+---
+
+## Before vs. After ErgoDesign
+
+<p align="center">
+  <img src="./assets/before-after-showcase.png" alt="Before vs After ErgoDesign 3-Pass Ergonomic Pipeline" width="100%" />
+</p>
 
 ---
 
